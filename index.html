@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieGalaxy</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="container-fluid top-header">
+        <div class="row align-items-center">
+            <div class="col-lg-2 d-none d-lg-block logo-section">
+                <a href="#"><img src="images/logo.png" alt="Disney logo" width="150" height="150"></a>
+            </div>
+
+            <div class="col-12 col-lg-10 col-xl-8 menu-section">
+                <nav class="navbar navbar-expand-lg">
+                    <div class="container-fluid">
+                        <a class="navbar-brand d-lg-none" href="#"></a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+
+                        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                            <ul class="navbar-nav me-auto">
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="page" href="home.html">HOME</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="movies.html">MOVIES</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="tvseries.html">TV SERIES</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="anime.html">ANIME</a>
+                                </li>
+                                
+   <li class="nav-item dropdown">
+
+    <a class="nav-link dropdown-toggle"
+       id="genreDropdown"
+       role="button"
+       data-bs-toggle="dropdown"
+       aria-expanded="false">
+
+        GENRES
+
+    </a>
+
+    <ul class="dropdown-menu genre-menu"
+        aria-labelledby="genreDropdown">
+
+        <li><a class="dropdown-item" href="genre.html?type=action">Action</a></li>
+
+        <li><a class="dropdown-item" href="genre.html?type=adventure">Adventure</a></li>
+
+        <li><a class="dropdown-item" href="genre.html?type=comedy">Comedy</a></li>
+
+        <li><a class="dropdown-item" href="genre.html?type=drama">Drama</a></li>
+
+        <li><a class="dropdown-item" href="genre.html?type=horror">Horror</a></li>
+
+        <li><a class="dropdown-item" href="genre.html?type=romance">Romance</a></li>
+
+        <li><a class="dropdown-item" href="genre.html?type=thriller">Thriller</a></li>
+
+        <li><a class="dropdown-item" href="genre.html?type=fantasy">Fantasy</a></li>
+
+        <li><a class="dropdown-item" href="genre.html?type=sci-fi">Sci-Fi</a></li>
+
+    </ul>
+
+</li>
+                                
+                                <li class="nav-item">
+                                    <a class="nav-link" href="login.html">LOGIN</a>
+                                </li>
+                            </ul>
+                            
+                            <form class="d-flex" role="search" action="search.html" method="get">
+    <input class="form-control me-2 search-box" type="search" name="q" placeholder="Search" aria-label="Search">
+    <button class="btn btn-outline-warning" type="submit">Search</button>
+</form>
+                            <!-- Profile button-->
+                            <button class="profile-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#profilePanel" aria-controls="profilePanel" aria-label="Open profile">
+                                <img src="images/profileuser.jpeg" class="profile-avatar-sm" alt="Profile photo">
+                            </button>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+
+            <div class="col-xl-2 d-none d-xl-block text-center right-logo-section">
+
+            </div>
+        </div>
+    </header>
+
+    <!--- slider-->
+
+    <div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/frozen2.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="images/doomsday.jpeg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="images/moneyheist.jpeg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+<!-- Brand tiles with hover video -->
+<section class="brands">
+    <div class="brands-row">
+
+        <a href="genre.html?type=family" class="brand-tile" aria-label="Disney">
+            <video muted loop playsinline preload="none" poster="images/disneylogo.jpg">
+                <source src="videos/disney.mp4" type="video/mp4">
+            </video>
+            <img src="images/disney.png" alt="Disney" class="brand-logo logo-white-on-dark">
+        </a>
+
+        <a href="genre.html?type=family" class="brand-tile" aria-label="Pixar">
+            <video muted loop playsinline preload="none" poster="images/pixar-poster.jpg">
+                <source src="videos/pixar.mp4" type="video/mp4">
+            </video>
+            <img src="images/pixar.jpg" alt="Pixar" class="brand-logo logo-invert">
+        </a>
+
+        <a href="genre.html?type=action" class="brand-tile" aria-label="Marvel">
+            <video muted loop playsinline preload="none" poster="images/marvelbjnj.png">
+                <source src="videos/marvel.mp4" type="video/mp4">
+            </video>
+            <img src="images/marvel.png" alt="Marvel" class="brand-logo logo-blend">
+        </a>
+
+        <a href="genre.html?type=sci-fi" class="brand-tile" aria-label="Star Wars">
+            <video muted loop playsinline preload="none" poster="images/starwars-poster.jpg">
+                <source src="videos/starwars.mp4" type="video/mp4">
+            </video>
+            <img src="images/starwars4.jpeg" alt="Star Wars" class="brand-logo logo-starwars">
+        </a>
+
+        <a href="genre.html?type=adventure" class="brand-tile" aria-label="National Geographic">
+            <video muted loop playsinline preload="none" poster="images/natgeo-poster.jpg">
+                <source src="videos/ng.mp4" type="video/mp4">
+            </video>
+            <img src="images/ng.png" alt="National Geographic" class="brand-logo logo-invert">
+        </a>
+
+    </div>
+</section>
+
+<!-- Trending movies -->
+<section class="shelf">
+    <h3 class="shelf-title">
+        <a href="movies.html">Trending Movies <span class="chev">&rsaquo;</span></a>
+    </h3>
+    <div class="shelf-wrap cards">
+        <div class="shelf-scroll" id="trendingRow">
+
+            <a href="#" class="movie-card">
+                <img src="images/odyssey.jpg" alt="Galactic Odyssey">
+                <h6 class="movie-name">Galactic Odyssey</h6>
+                <p class="movie-info">Released December 13</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/crimsonrun.jpg" alt="Crimson Run">
+                <h6 class="movie-name">Crimson Run</h6>
+                <p class="movie-info">Released December 18</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/thehiddenvalley.jpg" alt="The Hidden Valley">
+                <h6 class="movie-name">The Hidden Valley</h6>
+                <p class="movie-info">Premieres January 5</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/midnightecho.jpg" alt="Midnight Echoes">
+                <h6 class="movie-name">Midnight Echoes</h6>
+                <p class="movie-info">Season 3</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/sakuraskies.jpg" alt="Sakura Skies">
+                <h6 class="movie-name">Sakura Skies</h6>
+                <p class="movie-info">Released November 3</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/neonnights.jpg" alt="Neon Nights">
+                <h6 class="movie-name">Neon Nights</h6>
+                <p class="movie-info">Released October 21</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/silentharbour.jpg" alt="Silent Harbor">
+                <h6 class="movie-name">Silent Harbor</h6>
+                <p class="movie-info">Released September 9</p>
+            </a>
+
+        </div>
+        
+    </div>
+</section>
+
+<!-- Binge-Worthy Shows -->
+<section class="shelf">
+    <h3 class="shelf-title">
+        <a href="tvseries.html">Binge-Worthy Shows <span class="chev">&rsaquo;</span></a>
+    </h3>
+    <div class="shelf-wrap cards">
+        <div class="shelf-scroll" id="bingeRow">
+
+            <a href="#" class="movie-card">
+                <img src="images/strangerthings" alt="Stranger Things">
+                <h6 class="movie-name">Stranger Things</h6>
+                <p class="movie-info">5 Seasons</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/thelastfrontier.jpg" alt="The Last Frontier">
+                <h6 class="movie-name">The Last Frontier</h6>
+                <p class="movie-info">5 Seasons</p>
+                <p class="movie-soon">Leaving Soon</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/cityofshadows.jpg" alt="City of Shadows">
+                <h6 class="movie-name">City of Shadows</h6>
+                <p class="movie-info">2 Seasons</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/kitchenwars.jpg" alt="Kitchen Wars">
+                <h6 class="movie-name">Kitchen Wars</h6>
+                <p class="movie-info">8 Seasons</p>
+                <p class="movie-soon">Leaving Soon</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/squidgame.jpg" alt="Squid Game">
+                <h6 class="movie-name">Squid Game</h6>
+                <p class="movie-info">3 Seasons</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/dark.jpg" alt="Dark">
+                <h6 class="movie-name">Dark</h6>
+                <p class="movie-info">3 Seasons</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/thequeensgambit.jpg" alt="The Queen's Gambit">
+                <h6 class="movie-name">The Queen's Gambit</h6>
+                <p class="movie-info">1 Season</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/openroad.jpg" alt="Open Roads">
+                <h6 class="movie-name">Open Roads</h6>
+                <p class="movie-info">6 Seasons</p>
+            </a>
+
+
+
+        </div>
+    </div>
+</section>
+
+<!-- Most Popular in India -->
+<section class="shelf">
+    <h3 class="shelf-title">
+        <a href="movies.html">Most Popular in India <span class="chev">&rsaquo;</span></a>
+    </h3>
+
+    <div class="shelf-wrap cards">
+        <div class="shelf-scroll" id="popularIndiaRow">
+
+            <a href="#" class="movie-card">
+                <img src="images/jawan.jpg" alt="Jawan">
+                <h6 class="movie-name">Jawan</h6>
+                <p class="movie-info">2023 | Action, Thriller</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/pushpa2.jpg" alt="Pushpa 2">
+                <h6 class="movie-name">Pushpa 2: The Rule</h6>
+                <p class="movie-info">2024 | Action, Drama</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/rrr.jpg" alt="RRR">
+                <h6 class="movie-name">RRR</h6>
+                <p class="movie-info">2022 | Action, Adventure</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/dangal.jpg" alt="Dangal">
+                <h6 class="movie-name">Dangal</h6>
+                <p class="movie-info">2016 | Drama, Sports</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/kgf2.jpg" alt="KGF Chapter 2">
+                <h6 class="movie-name">KGF Chapter 2</h6>
+                <p class="movie-info">2022 | Action, Crime</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/3 idiots.jpg" alt="3 Idiots">
+                <h6 class="movie-name">3 Idiots</h6>
+                <p class="movie-info">2009 | Comedy, Drama</p>
+            </a>
+
+            <a href="#" class="movie-card">
+                <img src="images/tiger3.cHJkLWVtcy1hc3NldHMvbW92aWVzL2VjMDc3ODZmLTUyOTEtNGE1NC04NzM5LTQyZGJkMjQxMWM1ZC5qcGc=" alt="Tiger 3">
+                <h6 class="movie-name">Tiger 3</h6>
+                <p class="movie-info">2024 | crime, Action</p>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- Popular Opinions (reviews) -->
+<section class="shelf">
+    <h3 class="shelf-title">
+        <a href="#">Popular Opinions <span class="chev">&rsaquo;</span></a>
+    </h3>
+    <div class="shelf-wrap">
+        <div class="shelf-scroll" id="reviewRow">
+
+            <article class="review-card">
+                <div class="review-head">
+                    <span class="review-avatar">A</span>
+                    <div>
+                        <p class="review-user">Aarav M.</p>
+                        <p class="review-date">December 14, 2026</p>
+                    </div>
+                </div>
+                <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <h6 class="review-title">Galactic Odyssey</h6>
+                <p class="review-text">Stunning visuals and a story that actually keeps you guessing. The last 30 minutes had me on the edge of my seat, easily the best sci-fi of the year.</p>
+                <div class="review-foot">
+                    <a href="#" class="review-more">More</a>
+                    <span class="review-likes">&#9825; 128 &nbsp; &#128172; 14</span>
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="review-head">
+                    <span class="review-avatar">P</span>
+                    <div>
+                        <p class="review-user">Priya S.</p>
+                        <p class="review-date">December 10, 2026</p>
+                    </div>
+                </div>
+                <div class="review-stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+                <h6 class="review-title">Midnight Echoes</h6>
+                <p class="review-text">Great atmosphere and acting. The middle episodes drag a little, but the finale makes up for it. Perfect for a weekend binge.</p>
+                <div class="review-foot">
+                    <a href="#" class="review-more">More</a>
+                    <span class="review-likes">&#9825; 96 &nbsp; &#128172; 9</span>
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="review-head">
+                    <span class="review-avatar">R</span>
+                    <div>
+                        <p class="review-user">Rohan D.</p>
+                        <p class="review-date">December 6, 2026</p>
+                    </div>
+                </div>
+                <div class="review-stars" aria-label="3 out of 5 stars">&#9733;&#9733;&#9733;&#9734;&#9734;</div>
+                <h6 class="review-title">Crimson Run</h6>
+                <p class="review-text">Fun action scenes, but the plot is pretty predictable. Watch it for the car chases, not for the story.</p>
+                <div class="review-foot">
+                    <a href="#" class="review-more">More</a>
+                    <span class="review-likes">&#9825; 41 &nbsp; &#128172; 6</span>
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="review-head">
+                    <span class="review-avatar">S</span>
+                    <div>
+                        <p class="review-user">Sneha K.</p>
+                        <p class="review-date">December 2, 2026</p>
+                    </div>
+                </div>
+                <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <h6 class="review-title">Sakura Skies</h6>
+                <p class="review-text">Beautiful animation and a soundtrack I can't stop replaying. A lovely story for anime fans and newcomers alike.</p>
+                <div class="review-foot">
+                    <a href="#" class="review-more">More</a>
+                    <span class="review-likes">&#9825; 210 &nbsp; &#128172; 22</span>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+    
+
+
+    <!-- About -->
+    <div class="container mt-5 text-center">
+        <h2>MOVIE<span>GALAXY</span></h2>
+        <h5>Your Ultimate Destination for Movies & TV Series</h5>
+        <p class="mt-3">MovieGalaxy is your ultimate destination for discovering and exploring movies and TV series from around the world. From the latest blockbusters to timeless classics, explore a vast collection of entertainment across various genres, including Action, Adventure, Comedy, Drama, Horror, Romance, Sci-Fi, and Thriller. Discover trending titles, explore detailed movie information, and find your next favourite watch—all in one place. Your entertainment journey begins with MovieGalaxy!</p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="container-fluid footer mt-5 py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-6 col-md-3 footer-section">
+                    <h5 class="text-white">Company</h5>
+                    <a href="#">Our Team</a>
+                    <a href="#">Partner with Us</a>
+                    <a href="#">FAQs</a>
+                    <a href="#">Blog</a>
+                </div>
+                <div class="col-6 col-md-3 footer-section">
+                    <h5 class="text-white">Support</h5>
+                    <a href="#">About</a>
+                    <a href="#">Support Center</a>
+                    <a href="#">Feedback</a>
+                    <a href="#">Contact Us</a>
+                    <a href="#">Accessibility</a>
+                </div>
+                <div class="col-6 col-md-3 footer-section">
+                    <h5 class="text-white">Discover</h5>
+                    <a href="#">What to watch now</a>
+                    <a href="#">What to watch on Netflix</a>
+                    <a href="#">What to watch on Hulu</a>
+                    <a href="#">Movies Database</a>
+                </div>
+                <div class="col-6 col-md-3 footer-section">
+                    <h5 class="text-white">My media</h5>
+                    <a href="#">MovieGalaxy Media Server</a>
+                    <a href="#">Download App</a>
+                    <a href="#">Available Devices</a>
+                    <a href="#">Bug Bounty</a>
+                
+            </div>
+            <p class="text-center mt-4 mb-0">&copy; 2026 MovieGalaxy</p>
+        </div>
+    </footer>
+    <!-- Profile side panel -->
+    <div class="offcanvas offcanvas-end profile-panel" tabindex="-1" id="profilePanel" aria-labelledby="profilePanelLabel">
+        <div class="offcanvas-body d-flex flex-column align-items-center">
+            <!-- To use a photo instead of initials: <img src="images/profile.jpg" class="profile-avatar" alt="Profile photo"> -->
+            <img src="images/pf.jpg" class="profile-avatar" alt="Profile photo">
+            <h4 class="profile-name" id="profilePanelLabel">Profile User</h4>
+
+            <ul class="profile-menu list-unstyled w-100">
+                <li><a href="#">My Account</a></li>
+                <li><a href="#">Device Settings</a></li>
+                <li><a href="#">My Activity</a></li>
+                <li><a href="#">Watchlist</a></li>
+                <li><a href="#">Downloads</a></li>
+                <li><a href="#">Logout</a></li>
+            </ul>
+
+            <button type="button" class="profile-close mt-auto" data-bs-dismiss="offcanvas">&#10005; Close</button>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/search.js"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
